@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSM Module Arduino Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1 {
+            color: #0078d4;
+        }
+        pre {
+            background-color: #eee;
+            padding: 10px;
+            overflow-x: auto;
+        }
+        a {
+            color: #0078d4;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>GSM Module Arduino Project</h1>
+    <p>This repository contains an Arduino sketch to communicate with a GSM/GPRS module (SIM900/SIM800) using <code>SoftwareSerial</code>.</p>
+
+    <h2>Features</h2>
+    <ul>
+        <li>Test AT command communication</li>
+        <li>Check signal strength (<code>AT+CSQ</code>)</li>
+        <li>Check SIM card (<code>AT+CCID</code>)</li>
+        <li>Check network registration (<code>AT+CREG?</code>)</li>
+    </ul>
+
+    <h2>Files</h2>
+    <ul>
+        <li><a href="GSM_Module.ino">GSM_Module.ino</a> - Main Arduino sketch</li>
+    </ul>
+
+    <h2>Usage</h2>
+    <ol>
+        <li>Connect your Arduino and GSM module properly (TX → RX, RX → TX, GND, VCC).</li>
+        <li>Upload the <code>.ino</code> file to Arduino.</li>
+        <li>Open Serial Monitor at 9600 baud rate.</li>
+        <li>Observe responses from the GSM module.</li>
+    </ol>
+
+    <h2>Author</h2>
+    <p>Patel Hetanshi</p>
+</body>
+</html>
